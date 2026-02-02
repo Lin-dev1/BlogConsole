@@ -1,0 +1,42 @@
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\bin\Debug\net10.0\BlogConsole.exe
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\bin\Debug\net10.0\BlogConsole.deps.json
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\bin\Debug\net10.0\BlogConsole.runtimeconfig.json
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\bin\Debug\net10.0\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\bin\Debug\net10.0\BlogConsole.pdb
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfoInputs.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfo.cs
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\refint\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.pdb
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\BlogConsole.genruntimeconfig.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole\obj\Debug\net10.0\ref\BlogConsole.dll
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\bin\Debug\net10.0\BlogConsole.exe
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\bin\Debug\net10.0\BlogConsole.deps.json
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\bin\Debug\net10.0\BlogConsole.runtimeconfig.json
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\bin\Debug\net10.0\BlogConsole.dll
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\bin\Debug\net10.0\BlogConsole.pdb
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfoInputs.cache
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfo.cs
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.csproj.CoreCompileInputs.cache
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.dll
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\refint\BlogConsole.dll
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.pdb
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\BlogConsole.genruntimeconfig.cache
+D:\M2i Formation\FORMATION\PROJET FINAL\BlogConsole\BlogConsole\obj\Debug\net10.0\ref\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\bin\Debug\net10.0\BlogConsole.exe
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\bin\Debug\net10.0\BlogConsole.deps.json
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\bin\Debug\net10.0\BlogConsole.runtimeconfig.json
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\bin\Debug\net10.0\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\bin\Debug\net10.0\BlogConsole.pdb
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfoInputs.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.AssemblyInfo.cs
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.csproj.CoreCompileInputs.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\refint\BlogConsole.dll
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.pdb
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\BlogConsole.genruntimeconfig.cache
+C:\Users\Administrateur\OneDrive - M2I\Documents\PROJET FINAL\BlogConsole fini\BlogConsole\obj\Debug\net10.0\ref\BlogConsole.dll

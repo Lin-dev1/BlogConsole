@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\ui\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:ui\\consolehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\services\\commentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:services\\commentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\ui\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:ui\\ihm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\services\\articleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:services\\articleservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|c:\\users\\administrateur\\onedrive - m2i\\documents\\projet final\\blogconsole fini\\blogconsole\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE5E3A7E-1C53-AFE2-AC1B-76BA3218E9AB}|BlogConsole.csproj|solutionrelative:models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:29:18.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConsoleHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\UI\\ConsoleHelper.cs",
+              "RelativeDocumentMoniker": "UI\\ConsoleHelper.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\UI\\ConsoleHelper.cs",
+              "RelativeToolTip": "UI\\ConsoleHelper.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:06:00.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IHM.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\UI\\IHM.cs",
+              "RelativeDocumentMoniker": "UI\\IHM.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\UI\\IHM.cs",
+              "RelativeToolTip": "UI\\IHM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:02:17.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Services\\CommentServices.cs",
+              "RelativeDocumentMoniker": "Services\\CommentServices.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Services\\CommentServices.cs",
+              "RelativeToolTip": "Services\\CommentServices.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAIwJkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:40:26.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticleServices.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Services\\ArticleServices.cs",
+              "RelativeDocumentMoniker": "Services\\ArticleServices.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Services\\ArticleServices.cs",
+              "RelativeToolTip": "Services\\ArticleServices.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:40:14.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA6wBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:33:13.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Models\\Article.cs",
+              "ToolTip": "C:\\Users\\Administrateur\\OneDrive - M2I\\Documents\\PROJET FINAL\\BlogConsole fini\\BlogConsole\\Models\\Article.cs",
+              "RelativeToolTip": "Models\\Article.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wB0AAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:31:35.303Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1102,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
